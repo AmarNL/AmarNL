@@ -1,7 +1,9 @@
-# Hi, I'm Amar Rassam
+# Amar Rassam
 
-**[SideGrip](https://github.com/AmarNL/SideGrip)** is a Mac app that lets you choose what the buttons on an Evoluent VerticalMouse do.
+I make apps for Linux, macOS, Windows, Android and iOS.
 
-There was nothing wrong with my mouse, but its 2018 app couldn't run its driver on my Mac. So the app was rebuilt from scratch.
+Over the years I've made many apps for internal business use. Now, after many years, I'm getting back into it with the help of AI, and I'll be posting some of my apps here as open source.
 
-[Download](https://github.com/AmarNL/SideGrip/releases/latest) · [What's new](https://github.com/AmarNL/SideGrip/blob/main/CHANGELOG.md)
+**Published so far**
+- [SideGrip](https://github.com/AmarNL/SideGrip): choose what the buttons on an Evoluent VerticalMouse do (macOS)
+- [KeeForge-Win](https://github.com/AmarNL/KeeForge-Win): a password manager for KeePass vaults, based on [KeeForge](https://github.com/KeeForge/KeeForge) (Windows, early version)
