@@ -6,11 +6,11 @@
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">
     <circle cx="32" cy="74" r="4" fill="#3B82F6"/>
     <text x="46" y="78" fill="#CBD5E1" font-weight="600">Public Repositories</text>
-    <text x="436" y="78" fill="#F8FAFC" font-weight="700" text-anchor="end">14</text>
+    <text x="436" y="78" fill="#F8FAFC" font-weight="700" text-anchor="end">16</text>
 
     <circle cx="32" cy="100" r="4" fill="#10B981"/>
     <text x="46" y="104" fill="#CBD5E1" font-weight="600">Commits (This Year)</text>
-    <text x="436" y="104" fill="#F8FAFC" font-weight="700" text-anchor="end">46+</text>
+    <text x="436" y="104" fill="#F8FAFC" font-weight="700" text-anchor="end">48+</text>
 
     <circle cx="32" cy="126" r="4" fill="#F59E0B"/>
     <text x="46" y="130" fill="#CBD5E1" font-weight="600">Target Platforms</text>

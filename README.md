@@ -54,6 +54,8 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 | [**VaultDrop**](https://github.com/AmarNL/VaultDrop) | Zero-cloud encrypted LAN file sharing with one-time PIN/QR links & auto-expiry | Win / macOS / Linux |
 | [**MetaStrip**](https://github.com/AmarNL/MetaStrip) | Cross-platform EXIF, PDF & Office metadata privacy scrubber before sharing | Win / macOS / Linux |
 | [**SealBox**](https://github.com/AmarNL/SealBox) | Simple encrypted archive & folder sealer for USB drives and offline backups | Win / macOS / Linux |
+| [**WakeDeck**](https://github.com/AmarNL/WakeDeck) | Cross-platform Wake-on-LAN & SSH/RDP/SMB quick-launcher with live online checks | Win / macOS / Linux |
+| [**MacTool-X**](https://github.com/AmarNL/MacTool-X) | macOS system tweaks, Homebrew maintenance, LaunchAgent viewer & network toolbox | macOS |
 
 ---
 
