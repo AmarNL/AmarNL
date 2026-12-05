@@ -41,6 +41,19 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 
 ---
 
+## 🔭 Upcoming Security & Research Projects
+
+| Project | Focus (Early Scaffold) | Target |
+| :--- | :--- | :--- |
+| [**FirmScope**](https://github.com/AmarNL/FirmScope) | Firmware triage dashboard (extraction, secret scan & ELF hardening report) | Win / macOS / Linux |
+| [**UEFI-Diff**](https://github.com/AmarNL/UEFI-Diff) | Compare BIOS/UEFI images to highlight changed DXE drivers, NVRAM & security flags | Cross-platform |
+| [**NetWatch-Local**](https://github.com/AmarNL/NetWatch-Local) | Lightweight homelab LAN drift watcher for new MACs & unexpected open ports | Cross-platform |
+| [**PersistScan**](https://github.com/AmarNL/PersistScan) | Cross-platform startup & persistence auditor with YARA support | Win / macOS / Linux |
+| [**PcapLens**](https://github.com/AmarNL/PcapLens) | Focused IoT/network `.pcapng` triage (HTTP, DNS, MQTT/UPnP, TLS anomalies) | Cross-platform |
+| [**Rezmith**](https://github.com/AmarNL/Rezmith) *(Security Tab)* | Upcoming PE security triage (ASLR, DEP/NX, CFG, section entropy, Authenticode) | macOS |
+
+---
+
 ## 🛠️ Toolbox
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
