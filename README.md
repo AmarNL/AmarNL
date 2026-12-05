@@ -25,6 +25,7 @@ I started programming with **Visual Studio** and built numerous internal busines
 
 | Project | Description | Platforms | Tech |
 | :--- | :--- | :--- | :--- |
+| [**Rezmith**](https://github.com/AmarNL/Rezmith) | Native macOS resource editor, compiler & decompiler for `.exe`/`.dll`, `.res` and `.rc` files | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
 | [**SideGrip-X**](https://github.com/AmarNL/SideGrip-X) | Customize what the buttons on an Evoluent VerticalMouse do — cross-platform edition of SideGrip | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [**SideGrip**](https://github.com/AmarNL/SideGrip) | Native macOS app to remap and customize Evoluent VerticalMouse buttons | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
 | [**CryptSync-Local**](https://github.com/AmarNL/CryptSync-Local) | Keeps an encrypted copy of a folder in sync, based on [CryptSync](https://github.com/stefankueng/CryptSync) | Windows, macOS, Linux | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
