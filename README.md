@@ -1,8 +1,10 @@
 # Amar Rassam
 
-I work in IT infrastructure and end-user technology, with more than 15 years of experience. My resume is at [amar.rassam.nl](https://amar.rassam.nl).
+I've worked in IT since 1999. In that time I've done almost every kind of IT job: network administrator, system administrator, service and support consultant, web developer and app developer.
 
-I also make apps for Linux, macOS, Windows, Android and iOS. Over the years I've made many apps for internal business use. Now I'm getting back into it with the help of AI, and I'll be posting some of my apps here as open source.
+I started programming with Visual Studio and kept going from there. Over the years I've made many apps for internal business use. Today I work actively with AI and the tools around it, and I make apps for Linux, macOS, Windows, Android and iOS. Some of them I'm posting here as open source.
+
+My resume is at [amar.rassam.nl](https://amar.rassam.nl).
 
 **Published so far**
 - [SideGrip](https://github.com/AmarNL/SideGrip): choose what the buttons on an Evoluent VerticalMouse do (macOS)
