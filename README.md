@@ -58,8 +58,8 @@ I started programming with **Visual Studio** and built numerous internal busines
 ## 📊 GitHub Snapshot
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmarNL&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=64748B" alt="AmarNL GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmarNL&layout=compact&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=64748B" alt="AmarNL Top Languages" />
+  <img src="./assets/github-stats.svg" alt="AmarNL GitHub Snapshot" />
+  <img src="./assets/top-langs.svg" alt="AmarNL Top Languages" />
 </div>
 
 ---
