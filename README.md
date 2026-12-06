@@ -10,6 +10,7 @@
 ![Location](https://img.shields.io/badge/The_Hague-Netherlands-F97316?style=for-the-badge)
 ![Vibe](https://img.shields.io/badge/Mode-Local--First_%26_AI-8B5CF6?style=for-the-badge)
 [![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amar.rassam.nl)
+[![Hub](https://img.shields.io/badge/Project_Hub-amarnl.github.io-3B82F6?style=for-the-badge&logo=githubpages&logoColor=white)](https://amarnl.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amar_Rassam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amarrassam)
 
 </div>
@@ -44,6 +45,10 @@ I've worked in IT since **1999**, covering infrastructure, support, web, and app
 | [**EnvGuard**](https://github.com/AmarNL/EnvGuard) | Pre-push scanner for `.env` files, secrets & oversized binaries (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [**WakeDeck**](https://github.com/AmarNL/WakeDeck) | Wake-on-LAN & parallel TCP host reachability CLI (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [**RetroBench**](https://github.com/AmarNL/RetroBench) | 1999-style system info & quick CPU/RAM/disk micro-benchmark (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**hex-dump**](https://github.com/AmarNL/hex-dump) | Dependency-free x86-64 NASM 16-byte hex + ASCII file dumper | Win, macOS, Linux | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
+| [**magic-check**](https://github.com/AmarNL/magic-check) | Dependency-free x86-64 NASM binary header detector (ELF/PE/Mach-O/ZIP) | Win, macOS, Linux | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
+| [**win-sysinfo**](https://github.com/AmarNL/win-sysinfo) | Minimal ~2.5 KB Windows x64 NASM GUI popup displaying host name | Windows | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
+| [**xor-crypt**](https://github.com/AmarNL/xor-crypt) | Dependency-free x86-64 NASM repeating-key XOR file encryptor/decryptor | Win, macOS, Linux | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
 
 ---
 
