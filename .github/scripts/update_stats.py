@@ -13,17 +13,17 @@ ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "assets"
 
 LANG_COLORS = {
-    "C++": "#5E97D1",
-    "C": "#64748B",
-    "Swift": "#C98A69",
-    "C#": "#5FA896",
-    "Python": "#7C9CBF",
-    "PowerShell": "#8BB8E8",
-    "Shell": "#71A89B",
-    "Assembly": "#C9A769",
-    "Makefile": "#8FA876",
-    "HTML": "#B5836B",
-    "JavaScript": "#C9B469",
+    "C++": "#F2B33D",
+    "C": "#B7A9BD",
+    "Swift": "#EF6F4A",
+    "C#": "#8FD14F",
+    "Python": "#58B6E8",
+    "PowerShell": "#7D8CF5",
+    "Shell": "#3BB8A8",
+    "Assembly": "#D9A066",
+    "Makefile": "#5FC46B",
+    "HTML": "#E0527A",
+    "JavaScript": "#F2B33D",
 }
 
 
@@ -73,26 +73,26 @@ def main() -> None:
             lang_totals[lang] = lang_totals.get(lang, 0) + int(num_bytes)
 
     stats_svg = f"""<svg width="460" height="175" viewBox="0 0 460 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AmarNL GitHub Snapshot">
-  <rect x="0.5" y="0.5" width="459" height="174" fill="#0F141B" stroke="#2B3748"/>
-  <text x="24" y="34" fill="#8BB8E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">AmarNL's GitHub Snapshot</text>
-  <line x1="24" y1="48" x2="436" y2="48" stroke="#2B3748" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="459" height="174" fill="#1B1420" stroke="#3A2C46"/>
+  <text x="24" y="34" fill="#F2B33D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">AmarNL's GitHub Snapshot</text>
+  <line x1="24" y1="48" x2="436" y2="48" stroke="#3A2C46" stroke-width="1"/>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">
-    <rect x="28" y="70" width="7" height="7" fill="#5E97D1"/>
-    <text x="46" y="78" fill="#CBD5E1" font-weight="600">Public Repositories</text>
-    <text x="436" y="78" fill="#E6EDF3" font-weight="700" text-anchor="end">{public_repos}</text>
+    <rect x="28" y="70" width="7" height="7" fill="#F2B33D"/>
+    <text x="46" y="78" fill="#B7A9BD" font-weight="600">Public Repositories</text>
+    <text x="436" y="78" fill="#F2E9DC" font-weight="700" text-anchor="end">{public_repos}</text>
 
-    <rect x="28" y="96" width="7" height="7" fill="#5FA896"/>
-    <text x="46" y="104" fill="#CBD5E1" font-weight="600">Commits (This Year)</text>
-    <text x="436" y="104" fill="#E6EDF3" font-weight="700" text-anchor="end">{commits}</text>
+    <rect x="28" y="96" width="7" height="7" fill="#8FD14F"/>
+    <text x="46" y="104" fill="#B7A9BD" font-weight="600">Commits (This Year)</text>
+    <text x="436" y="104" fill="#F2E9DC" font-weight="700" text-anchor="end">{commits}</text>
 
-    <rect x="28" y="122" width="7" height="7" fill="#C9A769"/>
-    <text x="46" y="130" fill="#CBD5E1" font-weight="600">Target Platforms</text>
-    <text x="436" y="130" fill="#E6EDF3" font-weight="700" text-anchor="end">Win • Mac • Linux • iOS • Android</text>
+    <rect x="28" y="122" width="7" height="7" fill="#58B6E8"/>
+    <text x="46" y="130" fill="#B7A9BD" font-weight="600">Target Platforms</text>
+    <text x="436" y="130" fill="#F2E9DC" font-weight="700" text-anchor="end">Win • Mac • Linux • iOS • Android</text>
 
-    <rect x="28" y="148" width="7" height="7" fill="#8BB8E8"/>
-    <text x="46" y="156" fill="#CBD5E1" font-weight="600">IT Experience</text>
-    <text x="436" y="156" fill="#E6EDF3" font-weight="700" text-anchor="end">Since 1999 (25+ yrs)</text>
+    <rect x="28" y="148" width="7" height="7" fill="#C264D6"/>
+    <text x="46" y="156" fill="#B7A9BD" font-weight="600">IT Experience</text>
+    <text x="436" y="156" fill="#F2E9DC" font-weight="700" text-anchor="end">Since 1999 (25+ yrs)</text>
   </g>
 </svg>
 """
@@ -124,13 +124,13 @@ def main() -> None:
         color = LANG_COLORS.get(lang, "#94A3B8")
         legend_items.append(
             f'    <rect x="{cx - 4}" y="{cy - 4}" width="8" height="8" fill="{color}"/>\n'
-            f'    <text x="{tx}" y="{ty}" fill="#E6EDF3" font-weight="600">{lang}</text>\n'
-            f'    <text x="{vx}" y="{ty}" fill="#93A1B3" text-anchor="end">{pct:.1f}%</text>'
+            f'    <text x="{tx}" y="{ty}" fill="#F2E9DC" font-weight="600">{lang}</text>\n'
+            f'    <text x="{vx}" y="{ty}" fill="#B7A9BD" text-anchor="end">{pct:.1f}%</text>'
         )
 
     langs_svg = f"""<svg width="460" height="175" viewBox="0 0 460 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AmarNL Top Languages">
-  <rect x="0.5" y="0.5" width="459" height="174" fill="#0F141B" stroke="#2B3748"/>
-  <text x="24" y="34" fill="#8BB8E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Most Used Languages (Public Repos)</text>
+  <rect x="0.5" y="0.5" width="459" height="174" fill="#1B1420" stroke="#3A2C46"/>
+  <text x="24" y="34" fill="#F2B33D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Most Used Languages (Public Repos)</text>
 
   <g>
 {chr(10).join(bar_rects)}
