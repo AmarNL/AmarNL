@@ -21,17 +21,16 @@
 
 ---
 
-## 🕰️ Background (`Before RJ45 → Now`)
+## 🧭 Experience & Engineering Background
 
-```text
-Before RJ45 ──▶ Coax / BNC (10BASE2), T-connectors & 50-ohm terminators (and Token Ring!)
-OS Roots    ──▶ Windows NT 3.5 / 3.51, Novell NetWare & IPX/SPX before TCP/IP took over
-1999        ──▶ Official IT start: CRT monitors, SCSI/IDE jumpers, servers & Visual Studio
-2000s–2010s ──▶ Network & System Admin, Active Directory, support consulting & internal apps
-Now         ──▶ Building open-source, local-first tools (Swift, C#, C++, Python, NASM) + AI
-```
+| Era | Focus & Stack |
+| :--- | :--- |
+| **Pre-RJ45 Era** | 10BASE2 coax (BNC, T-connectors, 50-ohm terminators), Token Ring, Novell NetWare (IPX/SPX), and Windows NT 3.5 / 3.51 |
+| **1999** | Formal IT career start: SCSI/IDE hardware, server builds, and early Visual Studio development |
+| **2000s–2010s** | Network & Systems Administration (TCP/IP, Active Directory), service/support consulting, and internal business applications |
+| **Present** | Open-source, local-first software engineering across **Windows, macOS, Linux, Android & iOS** (`Swift`, `C#`, `C++`, `Python`, `x86-64 NASM`) augmented with AI workflows |
 
-I've worked in IT since **1999** (and cut my teeth on **Windows NT 3.5**, **Novell NetWare**, and **10BASE2 coax/BNC** networks before RJ45 became universal). I **love open source ❤️** and now pair that hands-on infrastructure and software background with **AI tooling** to build small, practical, local-first tools for **Windows, macOS, Linux, Android, and iOS**.
+With **25+ years** spanning bare-metal networking, systems administration, and software development, I focus on lightweight, local-first tools — from native desktop utilities and assembly CLIs to cross-platform open-source software ❤️.
 
 ---
 
