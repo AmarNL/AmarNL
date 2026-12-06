@@ -6,16 +6,16 @@
 
 <br/><br/>
 
-![IT Since 1999](https://img.shields.io/badge/In_IT_Since-1999_(25%2B_yrs)-2A1F33?style=for-the-badge&labelColor=1B1420)
-![Open Source](https://img.shields.io/badge/Love-Open_Source_%E2%9D%A4%EF%B8%8F-3A2C46?style=for-the-badge&labelColor=1B1420)
-![Old School](https://img.shields.io/badge/Roots-NT_3.5_%26_NetWare-2A1F33?style=for-the-badge&labelColor=1B1420)
-![Coax](https://img.shields.io/badge/Network-10BASE2_Coax_Survivor-3A2C46?style=for-the-badge&labelColor=1B1420)
-![Location](https://img.shields.io/badge/The_Hague-Netherlands-2A1F33?style=for-the-badge&labelColor=1B1420)
+![IT Since 1999](https://img.shields.io/badge/In_IT_Since-1999_(25%2B_yrs)-3B6E9C?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Love-Open_Source_%E2%9D%A4%EF%B8%8F-3A7D6E?style=for-the-badge)
+![Old School](https://img.shields.io/badge/Roots-NT_3.5_%26_NetWare-2B3748?style=for-the-badge)
+![Coax](https://img.shields.io/badge/Network-10BASE2_Coax_Survivor-475569?style=for-the-badge)
+![Location](https://img.shields.io/badge/The_Hague-Netherlands-334155?style=for-the-badge)
 <br/>
-[![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-F2B33D?style=for-the-badge&labelColor=1B1420&logo=googlechrome&logoColor=F2E9DC)](https://amar.rassam.nl)
-[![Website](https://img.shields.io/badge/Website-rassam.nl-F2B33D?style=for-the-badge&labelColor=1B1420&logo=googlechrome&logoColor=F2E9DC)](https://rassam.nl)
-[![Hub](https://img.shields.io/badge/Project_Hub-amarnl.github.io-3A2C46?style=for-the-badge&labelColor=1B1420&logo=githubpages&logoColor=F2E9DC)](https://amarnl.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amar_Rassam-2A1F33?style=for-the-badge&labelColor=1B1420&logo=linkedin&logoColor=F2E9DC)](https://www.linkedin.com/in/amarrassam)
+[![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-3A7D6E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amar.rassam.nl)
+[![Website](https://img.shields.io/badge/Website-rassam.nl-3B6E9C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rassam.nl)
+[![Hub](https://img.shields.io/badge/Project_Hub-amarnl.github.io-2B3748?style=for-the-badge&logo=githubpages&logoColor=white)](https://amarnl.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amar_Rassam-3B6E9C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amarrassam)
 
 </div>
 
