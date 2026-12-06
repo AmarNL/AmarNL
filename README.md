@@ -21,18 +21,16 @@
 
 ---
 
-## 🧭 Experience & Engineering Background
+## 🧭 What I Know & Build
 
-| Era | Focus & Stack |
+| Domain | Stack & Focus |
 | :--- | :--- |
-| **Foundations** | 10BASE2 coax (BNC, T-connectors, 50-ohm terminators), Token Ring, Novell NetWare (IPX/SPX), and Windows NT 3.5 / 3.51 |
-| **1999** | Formal IT career start: SCSI/IDE hardware, server builds, and early Visual Studio development |
-| **2000s–2010s** | Network & Systems Administration (TCP/IP, Active Directory), service/support consulting, and internal business applications |
-| **Present** | Enterprise & international branch IT infrastructure (firewalls, Meraki Wi-Fi, VDI/thin-clients, Ivanti/LANDesk, ServiceNow) alongside open-source, local-first software across **Windows, macOS, Linux, Android & iOS** (`Swift`, `C#`, `C++`, `Python`, `x86-64 NASM`) |
+| **Systems & Networking** | Windows, macOS & Linux internals, Active Directory, TCP/IP, firewalls, Wi-Fi, VDI & endpoint tooling (plus old-school 10BASE2 coax, Token Ring, NT 3.5 & NetWare roots) |
+| **Cross-Platform Apps** | Native & desktop utilities in **Swift** (macOS), **C#** (Windows/Linux), **C++**, and **Python** |
+| **Low-Level & Security** | **x86-64 NASM** assembly, PE/ELF/BIOS/UEFI inspection, firmware analysis & local-first encryption |
+| **AI & Automation** | Pairing 25+ years of hands-on IT & systems engineering with AI coding workflows |
 
-With **25+ years** spanning bare-metal networking, enterprise workplace infrastructure, and software development, I focus on lightweight, local-first tools — from native desktop utilities and assembly CLIs to cross-platform open-source software ❤️.
-
-**Certifications & Education:** `MCSE` • `MCITP` (Windows Server / AD) • `Check Point Firewall` • `ITIL & ASL` • `LL.B.` (Law) • `EASA UAS Remote Pilot (A1/A3)`
+I love **open source ❤️** and focus on lightweight, dependency-minimal, local-first tools. Full career history & resume: **[amar.rassam.nl](https://amar.rassam.nl)**.
 
 ---
 
