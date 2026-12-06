@@ -1,23 +1,23 @@
 <svg width="460" height="175" viewBox="0 0 460 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AmarNL GitHub Snapshot">
-  <rect x="0.5" y="0.5" width="459" height="174" fill="#0F141B" stroke="#2B3748"/>
-  <text x="24" y="34" fill="#8BB8E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">AmarNL's GitHub Snapshot</text>
-  <line x1="24" y1="48" x2="436" y2="48" stroke="#2B3748" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="459" height="174" fill="#1B1420" stroke="#3A2C46"/>
+  <text x="24" y="34" fill="#F2B33D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">AmarNL's GitHub Snapshot</text>
+  <line x1="24" y1="48" x2="436" y2="48" stroke="#3A2C46" stroke-width="1"/>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">
-    <rect x="28" y="70" width="7" height="7" fill="#5E97D1"/>
-    <text x="46" y="78" fill="#CBD5E1" font-weight="600">Public Repositories</text>
-    <text x="436" y="78" fill="#E6EDF3" font-weight="700" text-anchor="end">31</text>
+    <rect x="28" y="70" width="7" height="7" fill="#F2B33D"/>
+    <text x="46" y="78" fill="#B7A9BD" font-weight="600">Public Repositories</text>
+    <text x="436" y="78" fill="#F2E9DC" font-weight="700" text-anchor="end">31</text>
 
-    <rect x="28" y="96" width="7" height="7" fill="#5FA896"/>
-    <text x="46" y="104" fill="#CBD5E1" font-weight="600">Commits (This Year)</text>
-    <text x="436" y="104" fill="#E6EDF3" font-weight="700" text-anchor="end">107</text>
+    <rect x="28" y="96" width="7" height="7" fill="#8FD14F"/>
+    <text x="46" y="104" fill="#B7A9BD" font-weight="600">Commits (This Year)</text>
+    <text x="436" y="104" fill="#F2E9DC" font-weight="700" text-anchor="end">114</text>
 
-    <rect x="28" y="122" width="7" height="7" fill="#C9A769"/>
-    <text x="46" y="130" fill="#CBD5E1" font-weight="600">Target Platforms</text>
-    <text x="436" y="130" fill="#E6EDF3" font-weight="700" text-anchor="end">Win • Mac • Linux • iOS • Android</text>
+    <rect x="28" y="122" width="7" height="7" fill="#58B6E8"/>
+    <text x="46" y="130" fill="#B7A9BD" font-weight="600">Target Platforms</text>
+    <text x="436" y="130" fill="#F2E9DC" font-weight="700" text-anchor="end">Win • Mac • Linux • iOS • Android</text>
 
-    <rect x="28" y="148" width="7" height="7" fill="#8BB8E8"/>
-    <text x="46" y="156" fill="#CBD5E1" font-weight="600">IT Experience</text>
-    <text x="436" y="156" fill="#E6EDF3" font-weight="700" text-anchor="end">Since 1999 (25+ yrs)</text>
+    <rect x="28" y="148" width="7" height="7" fill="#C264D6"/>
+    <text x="46" y="156" fill="#B7A9BD" font-weight="600">IT Experience</text>
+    <text x="436" y="156" fill="#F2E9DC" font-weight="700" text-anchor="end">Since 1999 (25+ yrs)</text>
   </g>
 </svg>
