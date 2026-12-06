@@ -38,6 +38,7 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 | [**SideGrip-X**](https://github.com/AmarNL/SideGrip-X) | Same VerticalMouse superpowers, brought to Windows & Linux | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [**CryptSync-Local**](https://github.com/AmarNL/CryptSync-Local) | Keep an encrypted mirror of folders in sync (local-first) | Win, macOS, Linux | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | [**KeeForge-X**](https://github.com/AmarNL/KeeForge-X) | Clean KeePass vault manager (early version) | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| [**LenovoBiosGui**](https://github.com/AmarNL/LenovoBiosGui) | Windows GUI to inspect & safely edit Lenovo BIOS/UEFI settings via `root\wmi` | Windows | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 
 ---
 
