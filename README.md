@@ -6,10 +6,10 @@
 
 <br/><br/>
 
-![IT Since 1999](https://img.shields.io/badge/In_IT_Since-1999_(25%2B_yrs)-3B6E9C?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/Love-Open_Source_%E2%9D%A4%EF%B8%8F-3A7D6E?style=for-the-badge)
-![Old School](https://img.shields.io/badge/Roots-NT_3.5_%26_NetWare-2B3748?style=for-the-badge)
-![Coax](https://img.shields.io/badge/Network-10BASE2_Coax_Survivor-475569?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-25%2B_Years_(Est._1999)-3B6E9C?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Systems_%E2%80%A2_Security_%E2%80%A2_Cross--Platform-2B3748?style=for-the-badge)
+![Platforms](https://img.shields.io/badge/Platforms-Windows_%E2%80%A2_macOS_%E2%80%A2_Linux-3A7D6E?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source-MIT_Licensed-475569?style=for-the-badge)
 ![Location](https://img.shields.io/badge/The_Hague-Netherlands-334155?style=for-the-badge)
 <br/>
 [![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-3A7D6E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amar.rassam.nl)
