@@ -56,6 +56,14 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 | [**SealBox**](https://github.com/AmarNL/SealBox) | Simple encrypted archive & folder sealer for USB drives and offline backups | Win / macOS / Linux |
 | [**WakeDeck**](https://github.com/AmarNL/WakeDeck) | Cross-platform Wake-on-LAN & SSH/RDP/SMB quick-launcher with live online checks | Win / macOS / Linux |
 | [**MacTool-X**](https://github.com/AmarNL/MacTool-X) | macOS system tweaks, Homebrew maintenance, LaunchAgent viewer & network toolbox | macOS |
+| [**HashForge**](https://github.com/AmarNL/HashForge) | Fast checksum & signature verifier + NAS backup bit-rot scanner | Win / macOS / Linux |
+| [**EnvGuard**](https://github.com/AmarNL/EnvGuard) | Pre-push secret & large-file scanner for Git repositories | Cross-platform |
+| [**ClipVault**](https://github.com/AmarNL/ClipVault) | Local-first encrypted clipboard history & snippet manager | Win / macOS / Linux |
+| [**HomePing**](https://github.com/AmarNL/HomePing) | Lightweight mobile companion for homelab ping status & Wake-on-LAN | Android / iOS |
+| [**RetroBench**](https://github.com/AmarNL/RetroBench) | 1999-inspired retro UI system info & quick CPU/RAM/NVMe benchmark | Cross-platform |
+| [**DeskPulse**](https://github.com/AmarNL/DeskPulse) | Tiny menu-bar/tray widget for homelab ping, NAS health & coding uptime | Win / macOS / Linux |
+| [**PixelForge-Icon**](https://github.com/AmarNL/PixelForge-Icon) | One-click `.icns`, `.ico` & Linux app icon generator from SVG/PNG | Cross-platform |
+| [**TerminalDJ**](https://github.com/AmarNL/TerminalDJ) | Zero-cloud terminal ambient sound & retro mechanical-key soundboard | Cross-platform |
 
 ---
 
