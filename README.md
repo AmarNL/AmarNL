@@ -6,16 +6,16 @@
 
 <br/><br/>
 
-![IT Since 1999](https://img.shields.io/badge/In_IT_Since-1999_(25%2B_yrs)-2563EB?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/Love-Open_Source_%E2%9D%A4%EF%B8%8F-EF4444?style=for-the-badge)
-![Old School](https://img.shields.io/badge/Roots-NT_3.5_%26_NetWare-6366F1?style=for-the-badge)
-![Coax](https://img.shields.io/badge/Network-10BASE2_Coax_Survivor-F59E0B?style=for-the-badge)
-![Location](https://img.shields.io/badge/The_Hague-Netherlands-F97316?style=for-the-badge)
+![IT Since 1999](https://img.shields.io/badge/In_IT_Since-1999_(25%2B_yrs)-3B6E9C?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Love-Open_Source_%E2%9D%A4%EF%B8%8F-3A7D6E?style=for-the-badge)
+![Old School](https://img.shields.io/badge/Roots-NT_3.5_%26_NetWare-2B3748?style=for-the-badge)
+![Coax](https://img.shields.io/badge/Network-10BASE2_Coax_Survivor-475569?style=for-the-badge)
+![Location](https://img.shields.io/badge/The_Hague-Netherlands-334155?style=for-the-badge)
 <br/>
-[![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amar.rassam.nl)
-[![Website](https://img.shields.io/badge/Website-rassam.nl-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rassam.nl)
-[![Hub](https://img.shields.io/badge/Project_Hub-amarnl.github.io-3B82F6?style=for-the-badge&logo=githubpages&logoColor=white)](https://amarnl.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amar_Rassam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amarrassam)
+[![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-3A7D6E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amar.rassam.nl)
+[![Website](https://img.shields.io/badge/Website-rassam.nl-3B6E9C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rassam.nl)
+[![Hub](https://img.shields.io/badge/Project_Hub-amarnl.github.io-2B3748?style=for-the-badge&logo=githubpages&logoColor=white)](https://amarnl.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amar_Rassam-3B6E9C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amarrassam)
 
 </div>
 
@@ -28,9 +28,11 @@
 | **Foundations** | 10BASE2 coax (BNC, T-connectors, 50-ohm terminators), Token Ring, Novell NetWare (IPX/SPX), and Windows NT 3.5 / 3.51 |
 | **1999** | Formal IT career start: SCSI/IDE hardware, server builds, and early Visual Studio development |
 | **2000s–2010s** | Network & Systems Administration (TCP/IP, Active Directory), service/support consulting, and internal business applications |
-| **Present** | Open-source, local-first software engineering across **Windows, macOS, Linux, Android & iOS** (`Swift`, `C#`, `C++`, `Python`, `x86-64 NASM`) augmented with AI workflows |
+| **Present** | Enterprise & international branch IT infrastructure (firewalls, Meraki Wi-Fi, VDI/thin-clients, Ivanti/LANDesk, ServiceNow) alongside open-source, local-first software across **Windows, macOS, Linux, Android & iOS** (`Swift`, `C#`, `C++`, `Python`, `x86-64 NASM`) |
 
-With **25+ years** spanning bare-metal networking, systems administration, and software development, I focus on lightweight, local-first tools — from native desktop utilities and assembly CLIs to cross-platform open-source software ❤️.
+With **25+ years** spanning bare-metal networking, enterprise workplace infrastructure, and software development, I focus on lightweight, local-first tools — from native desktop utilities and assembly CLIs to cross-platform open-source software ❤️.
+
+**Certifications & Education:** `MCSE` • `MCITP` (Windows Server / AD) • `Check Point Firewall` • `ITIL & ASL` • `LL.B.` (Law) • `EASA UAS Remote Pilot (A1/A3)`
 
 ---
 
