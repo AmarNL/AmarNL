@@ -25,7 +25,7 @@
 
 | Era | Focus & Stack |
 | :--- | :--- |
-| **Pre-RJ45 Era** | 10BASE2 coax (BNC, T-connectors, 50-ohm terminators), Token Ring, Novell NetWare (IPX/SPX), and Windows NT 3.5 / 3.51 |
+| **Foundations** | 10BASE2 coax (BNC, T-connectors, 50-ohm terminators), Token Ring, Novell NetWare (IPX/SPX), and Windows NT 3.5 / 3.51 |
 | **1999** | Formal IT career start: SCSI/IDE hardware, server builds, and early Visual Studio development |
 | **2000s–2010s** | Network & Systems Administration (TCP/IP, Active Directory), service/support consulting, and internal business applications |
 | **Present** | Open-source, local-first software engineering across **Windows, macOS, Linux, Android & iOS** (`Swift`, `C#`, `C++`, `Python`, `x86-64 NASM`) augmented with AI workflows |
