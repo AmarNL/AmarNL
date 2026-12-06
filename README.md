@@ -7,9 +7,13 @@
 <br/><br/>
 
 ![IT Since 1999](https://img.shields.io/badge/In_IT_Since-1999_(25%2B_yrs)-2563EB?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Love-Open_Source_%E2%9D%A4%EF%B8%8F-EF4444?style=for-the-badge)
+![Old School](https://img.shields.io/badge/Roots-NT_3.5_%26_NetWare-6366F1?style=for-the-badge)
+![Coax](https://img.shields.io/badge/Network-10BASE2_Coax_Survivor-F59E0B?style=for-the-badge)
 ![Location](https://img.shields.io/badge/The_Hague-Netherlands-F97316?style=for-the-badge)
-![Vibe](https://img.shields.io/badge/Mode-Local--First_%26_AI-8B5CF6?style=for-the-badge)
+<br/>
 [![Resume](https://img.shields.io/badge/Resume-amar.rassam.nl-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amar.rassam.nl)
+[![Website](https://img.shields.io/badge/Website-rassam.nl-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rassam.nl)
 [![Hub](https://img.shields.io/badge/Project_Hub-amarnl.github.io-3B82F6?style=for-the-badge&logo=githubpages&logoColor=white)](https://amarnl.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amar_Rassam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amarrassam)
 
@@ -17,16 +21,17 @@
 
 ---
 
-## 🕰️ Background (`1999 → Now`)
+## 🕰️ Background (`Before RJ45 → Now`)
 
 ```text
-1999  ──▶  Started in IT (networks, servers, Windows NT/2000 & Visual Studio)
-2000s ──▶  Network & System Admin + Service & Support Consultant
-2010s ──▶  Built internal business apps & web tools across stacks
-Now   ──▶  Building practical open-source & local-first tools with AI
+Before RJ45 ──▶ Coax / BNC (10BASE2), T-connectors & 50-ohm terminators (and Token Ring!)
+OS Roots    ──▶ Windows NT 3.5 / 3.51, Novell NetWare & IPX/SPX before TCP/IP took over
+1999        ──▶ Official IT start: CRT monitors, SCSI/IDE jumpers, servers & Visual Studio
+2000s–2010s ──▶ Network & System Admin, Active Directory, support consulting & internal apps
+Now         ──▶ Building open-source, local-first tools (Swift, C#, C++, Python, NASM) + AI
 ```
 
-I've worked in IT since **1999**, covering infrastructure, support, web, and app development. Today I pair that background with **AI tooling** to build small, practical, local-first tools for **Windows, macOS, Linux, Android, and iOS**.
+I've worked in IT since **1999** (and cut my teeth on **Windows NT 3.5**, **Novell NetWare**, and **10BASE2 coax/BNC** networks before RJ45 became universal). I **love open source ❤️** and now pair that hands-on infrastructure and software background with **AI tooling** to build small, practical, local-first tools for **Windows, macOS, Linux, Android, and iOS**.
 
 ---
 
@@ -80,6 +85,7 @@ I've worked in IT since **1999**, covering infrastructure, support, web, and app
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![x86-64 NASM](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -104,6 +110,7 @@ I've worked in IT since **1999**, covering infrastructure, support, web, and app
 <details>
 <summary>🧭 <b>How I Build</b></summary>
 
+- **Open source first:** I love open-source software — sharing small, dependency-free tools so anyone can inspect, learn from, or adapt them.
 - **Cross-platform consistency:** When I rely on a small utility on one OS, I like having the same workflow available on the others (`SideGrip` & `SideGrip-X`).
 - **Local-first by default:** Tools for files, backups, and passwords should work offline on your own machine without requiring a cloud account (`CryptSync-Local`, `KeeForge-X`, `HashForge`).
 - **Small & focused:** Most of these repos start as tiny single-purpose scripts or utilities built to solve an everyday annoyance.
@@ -114,6 +121,8 @@ I've worked in IT since **1999**, covering infrastructure, support, web, and app
 
 ## 📬 Connect
 
-- 🌐 **Resume & Portfolio:** [amar.rassam.nl](https://amar.rassam.nl)
+- 🌐 **Website:** [rassam.nl](https://rassam.nl)
+- 📄 **Resume & Portfolio:** [amar.rassam.nl](https://amar.rassam.nl)
+- 🚀 **Project Hub:** [amarnl.github.io](https://amarnl.github.io/)
 - 💼 **LinkedIn:** [linkedin.com/in/amarrassam](https://www.linkedin.com/in/amarrassam)
 - ✉️ **Contact:** [amar.rassam.nl/#contact](https://amar.rassam.nl/#contact)
