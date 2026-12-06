@@ -16,55 +16,55 @@
 
 ---
 
-## 🕰️ From CRT Monitors to AI (`1999 → Now`)
+## 🕰️ Background (`1999 → Now`)
 
 ```text
-1999  ──▶  Started in IT (cables, servers, Windows NT/2000 & Visual Studio)
+1999  ──▶  Started in IT (networks, servers, Windows NT/2000 & Visual Studio)
 2000s ──▶  Network & System Admin + Service & Support Consultant
 2010s ──▶  Built internal business apps & web tools across stacks
-Now   ──▶  Shipping cross-platform open-source apps + building with AI
+Now   ──▶  Building practical open-source & local-first tools with AI
 ```
 
-I've worn almost every IT hat there is. These days I combine **25+ years** of hands-on infrastructure and software experience with **AI tooling** to build fast, local-first apps for **Windows, macOS, Linux, Android, and iOS**.
+I've worked in IT since **1999**, covering infrastructure, support, web, and app development. Today I pair that background with **AI tooling** to build small, practical, local-first tools for **Windows, macOS, Linux, Android, and iOS**.
 
 ---
 
-## 🚀 Open-Source Toybox
+## ✅ Built & Working Projects
 
 | Project | What It Does | Platforms | Stack |
 | :--- | :--- | :--- | :--- |
-| [**Rezmith**](https://github.com/AmarNL/Rezmith) | Forge Windows `.exe`/`.dll`, `.res` & `.rc` resources natively on a Mac | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
-| [**SideGrip**](https://github.com/AmarNL/SideGrip) | Tame Evoluent VerticalMouse buttons natively on macOS | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
-| [**SideGrip-X**](https://github.com/AmarNL/SideGrip-X) | Same VerticalMouse superpowers, brought to Windows & Linux | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
-| [**CryptSync-Local**](https://github.com/AmarNL/CryptSync-Local) | Keep an encrypted mirror of folders in sync (local-first) | Win, macOS, Linux | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| [**KeeForge-X**](https://github.com/AmarNL/KeeForge-X) | Clean KeePass vault manager (early version) | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| [**Rezmith**](https://github.com/AmarNL/Rezmith) | Native macOS resource editor, compiler & decompiler for `.exe`/`.dll`, `.res` & `.rc` files (`v1.0.0`) | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
+| [**SideGrip**](https://github.com/AmarNL/SideGrip) | Native macOS app to customize Evoluent VerticalMouse buttons (`v3.1`) | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
+| [**SideGrip-X**](https://github.com/AmarNL/SideGrip-X) | Cross-platform Evoluent VerticalMouse button remapper (`v3.1.0`) | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| [**CryptSync-Local**](https://github.com/AmarNL/CryptSync-Local) | Keep an encrypted mirror of folders in sync locally (`v1.1`) | Win, macOS, Linux | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| [**KeeForge-X**](https://github.com/AmarNL/KeeForge-X) | Simple KeePass vault password manager (`v0.4.1`) | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [**LenovoBiosGui**](https://github.com/AmarNL/LenovoBiosGui) | Windows GUI to inspect & safely edit Lenovo BIOS/UEFI settings via `root\wmi` | Windows | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| [**LidClose-Control**](https://github.com/AmarNL/LidClose-Control) | Windows batch utility to toggle lid-close sleep & idle timeout via `powercfg` | Windows | ![Batch](https://img.shields.io/badge/Batch-4D4D4D?style=flat-square&logo=windowsterminal&logoColor=white) |
+| [**HashForge**](https://github.com/AmarNL/HashForge) | Checksum (`SHA-256`/`512`) & backup manifest bit-rot verifier (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**EnvGuard**](https://github.com/AmarNL/EnvGuard) | Pre-push scanner for `.env` files, secrets & oversized binaries (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**WakeDeck**](https://github.com/AmarNL/WakeDeck) | Wake-on-LAN & parallel TCP host reachability CLI (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**RetroBench**](https://github.com/AmarNL/RetroBench) | 1999-style system info & quick CPU/RAM/disk micro-benchmark (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
 ---
 
-## 🔭 Upcoming Security & Research Projects
+## 🔭 Planned / Not Built Yet (Early Scaffolds)
 
-| Project | Focus (Early Scaffold) | Target |
+| Project | Planned Focus | Target |
 | :--- | :--- | :--- |
 | [**FirmScope**](https://github.com/AmarNL/FirmScope) | Firmware triage dashboard (extraction, secret scan & ELF hardening report) | Win / macOS / Linux |
-| [**UEFI-Diff**](https://github.com/AmarNL/UEFI-Diff) | Compare BIOS/UEFI images to highlight changed DXE drivers, NVRAM & security flags | Cross-platform |
-| [**NetWatch-Local**](https://github.com/AmarNL/NetWatch-Local) | Lightweight homelab LAN drift watcher for new MACs & unexpected open ports | Cross-platform |
+| [**UEFI-Diff**](https://github.com/AmarNL/UEFI-Diff) | Compare BIOS/UEFI images for changed DXE drivers, NVRAM & security flags | Cross-platform |
+| [**NetWatch-Local**](https://github.com/AmarNL/NetWatch-Local) | Lightweight LAN drift watcher for new MACs & unexpected open ports | Cross-platform |
 | [**PersistScan**](https://github.com/AmarNL/PersistScan) | Cross-platform startup & persistence auditor with YARA support | Win / macOS / Linux |
 | [**PcapLens**](https://github.com/AmarNL/PcapLens) | Focused IoT/network `.pcapng` triage (HTTP, DNS, MQTT/UPnP, TLS anomalies) | Cross-platform |
-| [**Rezmith**](https://github.com/AmarNL/Rezmith) *(Security Tab)* | Upcoming PE security triage (ASLR, DEP/NX, CFG, section entropy, Authenticode) | macOS |
-| [**VaultDrop**](https://github.com/AmarNL/VaultDrop) | Zero-cloud encrypted LAN file sharing with one-time PIN/QR links & auto-expiry | Win / macOS / Linux |
-| [**MetaStrip**](https://github.com/AmarNL/MetaStrip) | Cross-platform EXIF, PDF & Office metadata privacy scrubber before sharing | Win / macOS / Linux |
-| [**SealBox**](https://github.com/AmarNL/SealBox) | Simple encrypted archive & folder sealer for USB drives and offline backups | Win / macOS / Linux |
-| [**WakeDeck**](https://github.com/AmarNL/WakeDeck) | Cross-platform Wake-on-LAN & SSH/RDP/SMB quick-launcher with live online checks | Win / macOS / Linux |
-| [**MacTool-X**](https://github.com/AmarNL/MacTool-X) | macOS system tweaks, Homebrew maintenance, LaunchAgent viewer & network toolbox | macOS |
-| [**HashForge**](https://github.com/AmarNL/HashForge) | Fast checksum & signature verifier + NAS backup bit-rot scanner | Win / macOS / Linux |
-| [**EnvGuard**](https://github.com/AmarNL/EnvGuard) | Pre-push secret & large-file scanner for Git repositories | Cross-platform |
+| [**VaultDrop**](https://github.com/AmarNL/VaultDrop) | Zero-cloud encrypted LAN file sharing with one-time PIN/QR links | Win / macOS / Linux |
+| [**MetaStrip**](https://github.com/AmarNL/MetaStrip) | Cross-platform EXIF, PDF & Office metadata privacy scrubber | Win / macOS / Linux |
+| [**SealBox**](https://github.com/AmarNL/SealBox) | Encrypted archive & folder sealer for USB drives and offline backups | Win / macOS / Linux |
+| [**MacTool-X**](https://github.com/AmarNL/MacTool-X) | macOS system tweaks, Homebrew maintenance & network diagnostics | macOS |
 | [**ClipVault**](https://github.com/AmarNL/ClipVault) | Local-first encrypted clipboard history & snippet manager | Win / macOS / Linux |
-| [**HomePing**](https://github.com/AmarNL/HomePing) | Lightweight mobile companion for homelab ping status & Wake-on-LAN | Android / iOS |
-| [**RetroBench**](https://github.com/AmarNL/RetroBench) | 1999-inspired retro UI system info & quick CPU/RAM/NVMe benchmark | Cross-platform |
-| [**DeskPulse**](https://github.com/AmarNL/DeskPulse) | Tiny menu-bar/tray widget for homelab ping, NAS health & coding uptime | Win / macOS / Linux |
+| [**HomePing**](https://github.com/AmarNL/HomePing) | Lightweight mobile companion for host ping status & Wake-on-LAN | Android / iOS |
+| [**DeskPulse**](https://github.com/AmarNL/DeskPulse) | Menu-bar/tray widget for host latency & coding uptime | Win / macOS / Linux |
 | [**PixelForge-Icon**](https://github.com/AmarNL/PixelForge-Icon) | One-click `.icns`, `.ico` & Linux app icon generator from SVG/PNG | Cross-platform |
-| [**TerminalDJ**](https://github.com/AmarNL/TerminalDJ) | Zero-cloud terminal ambient sound & retro mechanical-key soundboard | Cross-platform |
+| [**TerminalDJ**](https://github.com/AmarNL/TerminalDJ) | Zero-cloud terminal ambient sound & retro key soundboard | Cross-platform |
 
 ---
 
@@ -73,9 +73,9 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -97,12 +97,11 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 ---
 
 <details>
-<summary>🕹️ <b>Click for Side Quests &amp; Nerd Facts</b></summary>
+<summary>🧭 <b>How I Build</b></summary>
 
-- 🖱️ **Cross-OS mouse OCD:** Built `SideGrip` (Mac) + `SideGrip-X` (Windows/Linux) just so one ergonomic mouse behaves identically everywhere.
-- 🧰 **Home lab & hardware hoarder:** Running a multi-OS fleet (desktops, ThinkPads, Macs, and NAS boxes) with a drawer full of spare NVMe SSDs and SO-DIMM sticks.
-- 🔐 **Local-first fan:** Your files and passwords belong on your own machines (`CryptSync-Local`, `KeeForge-X`).
-- 🤖 **2026 plot twist:** After 25+ years of doing it manually, having a blast pairing old-school systems knowledge with AI coding agents.
+- **Cross-platform consistency:** When I rely on a small utility on one OS, I like having the same workflow available on the others (`SideGrip` & `SideGrip-X`).
+- **Local-first by default:** Tools for files, backups, and passwords should work offline on your own machine without requiring a cloud account (`CryptSync-Local`, `KeeForge-X`, `HashForge`).
+- **Small & focused:** Most of these repos start as tiny single-purpose scripts or utilities built to solve an everyday annoyance.
 
 </details>
 
@@ -112,4 +111,4 @@ I've worn almost every IT hat there is. These days I combine **25+ years** of ha
 
 - 🌐 **Resume & Portfolio:** [amar.rassam.nl](https://amar.rassam.nl)
 - 💼 **LinkedIn:** [linkedin.com/in/amarrassam](https://www.linkedin.com/in/amarrassam)
-- ✉️ **Say Hi:** [amar.rassam.nl/#contact](https://amar.rassam.nl/#contact)
+- ✉️ **Contact:** [amar.rassam.nl/#contact](https://amar.rassam.nl/#contact)
