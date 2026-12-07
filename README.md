@@ -21,23 +21,25 @@
 
 ---
 
-## 🧭 What I Know & Build
+## What I Know & Build
 
 | Domain | Stack & Focus |
 | :--- | :--- |
-| **Systems & Networking** | Windows, macOS & Linux internals, Active Directory, TCP/IP, firewalls, Wi-Fi, VDI & endpoint tooling (plus old-school 10BASE2 coax, Token Ring, NT 3.5 & NetWare roots) |
+| **Systems & Networking** | Windows, macOS & Linux internals, Active Directory, TCP/IP, firewalls, Wi-Fi, VDI & endpoint tooling (10BASE2 coax, Token Ring, NT 3.5 & NetWare roots) |
 | **Cross-Platform Apps** | Native & desktop utilities in **Swift** (macOS), **C#** (Windows/Linux), **C++**, and **Python** |
-| **Low-Level & Security** | **x86-64 NASM** assembly, PE/ELF/BIOS/UEFI inspection, firmware analysis & local-first encryption |
+| **Low-Level, Compilers & Security** | **x86-64 NASM** assembly, DSL compilers (`KODEX`), PE/ELF/BIOS/UEFI inspection, firmware analysis & local-first encryption |
+| **Web & Interactive Graphics** | **HTML5**, **CSS**, **JavaScript**, **WebGL2 / GLSL** shaders, physics simulations & **PHP** ([Lab](https://amarnl.github.io/lab/) · [Games](https://amarnl.github.io/games/)) |
 | **AI & Automation** | Pairing 25+ years of hands-on IT & systems engineering with AI coding workflows |
 
-I love **open source ❤️** and focus on lightweight, dependency-minimal, local-first tools. Full career history & resume: **[amar.rassam.nl](https://amar.rassam.nl)**.
+I focus on **open-source**, lightweight, dependency-minimal, local-first tools. Full career history & resume: **[amar.rassam.nl](https://amar.rassam.nl)**.
 
 ---
 
-## ✅ Built & Working Projects
+## Built & Working Projects
 
 | Project | What It Does | Platforms | Stack |
 | :--- | :--- | :--- | :--- |
+| [**KODEX**](https://github.com/AmarNL/KODEX) | Domain-specific systems language & compiler (`kodexc`) for lossless compression, Galois Field SIMD & deterministic systems (`v1.1.0`) | Win, macOS, Linux | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | [**Rezmith**](https://github.com/AmarNL/Rezmith) | Native macOS resource editor, compiler & decompiler for `.exe`/`.dll`, `.res` & `.rc` files (`v1.0.0`) | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
 | [**SideGrip**](https://github.com/AmarNL/SideGrip) | Native macOS app to customize Evoluent VerticalMouse buttons (`v3.1`) | macOS | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
 | [**SideGrip-X**](https://github.com/AmarNL/SideGrip-X) | Cross-platform Evoluent VerticalMouse button remapper (`v3.1.0`) | Windows, Linux | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
@@ -56,7 +58,7 @@ I love **open source ❤️** and focus on lightweight, dependency-minimal, loca
 
 ---
 
-## 🔭 Planned / Not Built Yet (Early Scaffolds)
+## Planned / Not Built Yet (Early Scaffolds)
 
 | Project | Planned Focus | Target |
 | :--- | :--- | :--- |
@@ -77,7 +79,7 @@ I love **open source ❤️** and focus on lightweight, dependency-minimal, loca
 
 ---
 
-## 🛠️ Toolbox
+## Toolbox
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -97,7 +99,7 @@ I love **open source ❤️** and focus on lightweight, dependency-minimal, loca
 
 ---
 
-## 📊 GitHub Snapshot
+## GitHub Snapshot
 
 <div align="center">
   <img src="./assets/github-stats.svg" alt="AmarNL GitHub Snapshot" />
@@ -107,7 +109,7 @@ I love **open source ❤️** and focus on lightweight, dependency-minimal, loca
 ---
 
 <details>
-<summary>🧭 <b>How I Build</b></summary>
+<summary><b>How I Build</b></summary>
 
 - **Open source first:** I love open-source software — sharing small, dependency-free tools so anyone can inspect, learn from, or adapt them.
 - **Cross-platform consistency:** When I rely on a small utility on one OS, I like having the same workflow available on the others (`SideGrip` & `SideGrip-X`).
@@ -118,10 +120,12 @@ I love **open source ❤️** and focus on lightweight, dependency-minimal, loca
 
 ---
 
-## 📬 Connect
+## Connect
 
-- 🌐 **Website:** [rassam.nl](https://rassam.nl)
-- 📄 **Resume & Portfolio:** [amar.rassam.nl](https://amar.rassam.nl)
-- 🚀 **Project Hub:** [amarnl.github.io](https://amarnl.github.io/)
-- 💼 **LinkedIn:** [linkedin.com/in/amarrassam](https://www.linkedin.com/in/amarrassam)
-- ✉️ **Contact:** [amar.rassam.nl/#contact](https://amar.rassam.nl/#contact)
+- **Website:** [rassam.nl](https://rassam.nl)
+- **Resume & Portfolio:** [amar.rassam.nl](https://amar.rassam.nl)
+- **Project Hub:** [amarnl.github.io](https://amarnl.github.io/)
+- **3D & Shader Lab:** [amarnl.github.io/lab](https://amarnl.github.io/lab/)
+- **Arcade Games:** [amarnl.github.io/games](https://amarnl.github.io/games/)
+- **LinkedIn:** [linkedin.com/in/amarrassam](https://www.linkedin.com/in/amarrassam)
+- **Contact:** [amar.rassam.nl/#contact](https://amar.rassam.nl/#contact)
