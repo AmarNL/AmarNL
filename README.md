@@ -55,27 +55,20 @@ I focus on **open-source**, lightweight, dependency-minimal, local-first tools. 
 | [**magic-check**](https://github.com/AmarNL/magic-check) | Dependency-free x86-64 NASM binary header detector (ELF/PE/Mach-O/ZIP) | Win, macOS, Linux | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
 | [**win-sysinfo**](https://github.com/AmarNL/win-sysinfo) | Minimal ~2.5 KB Windows x64 NASM GUI popup displaying host name | Windows | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
 | [**xor-crypt**](https://github.com/AmarNL/xor-crypt) | Dependency-free x86-64 NASM repeating-key XOR file encryptor/decryptor | Win, macOS, Linux | ![Assembly](https://img.shields.io/badge/x86--64_NASM-6E4C13?style=flat-square) |
-
----
-
-## Planned / Not Built Yet (Early Scaffolds)
-
-| Project | Planned Focus | Target |
-| :--- | :--- | :--- |
-| [**FirmScope**](https://github.com/AmarNL/FirmScope) | Firmware triage dashboard (extraction, secret scan & ELF hardening report) | Win / macOS / Linux |
-| [**UEFI-Diff**](https://github.com/AmarNL/UEFI-Diff) | Compare BIOS/UEFI images for changed DXE drivers, NVRAM & security flags | Cross-platform |
-| [**NetWatch-Local**](https://github.com/AmarNL/NetWatch-Local) | Lightweight LAN drift watcher for new MACs & unexpected open ports | Cross-platform |
-| [**PersistScan**](https://github.com/AmarNL/PersistScan) | Cross-platform startup & persistence auditor with YARA support | Win / macOS / Linux |
-| [**PcapLens**](https://github.com/AmarNL/PcapLens) | Focused IoT/network `.pcapng` triage (HTTP, DNS, MQTT/UPnP, TLS anomalies) | Cross-platform |
-| [**VaultDrop**](https://github.com/AmarNL/VaultDrop) | Zero-cloud encrypted LAN file sharing with one-time PIN/QR links | Win / macOS / Linux |
-| [**MetaStrip**](https://github.com/AmarNL/MetaStrip) | Cross-platform EXIF, PDF & Office metadata privacy scrubber | Win / macOS / Linux |
-| [**SealBox**](https://github.com/AmarNL/SealBox) | Encrypted archive & folder sealer for USB drives and offline backups | Win / macOS / Linux |
-| [**MacTool-X**](https://github.com/AmarNL/MacTool-X) | macOS system tweaks, Homebrew maintenance & network diagnostics | macOS |
-| [**ClipVault**](https://github.com/AmarNL/ClipVault) | Local-first encrypted clipboard history & snippet manager | Win / macOS / Linux |
-| [**HomePing**](https://github.com/AmarNL/HomePing) | Lightweight mobile companion for host ping status & Wake-on-LAN | Android / iOS |
-| [**DeskPulse**](https://github.com/AmarNL/DeskPulse) | Menu-bar/tray widget for host latency & coding uptime | Win / macOS / Linux |
-| [**PixelForge-Icon**](https://github.com/AmarNL/PixelForge-Icon) | One-click `.icns`, `.ico` & Linux app icon generator from SVG/PNG | Cross-platform |
-| [**TerminalDJ**](https://github.com/AmarNL/TerminalDJ) | Zero-cloud terminal ambient sound & retro key soundboard | Cross-platform |
+| [**FirmScope**](https://github.com/AmarNL/FirmScope) | Firmware triage CLI: entropy, magic signatures, secret scan & ELF hardening (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**UEFI-Diff**](https://github.com/AmarNL/UEFI-Diff) | Compare BIOS/UEFI images by 4KB chunk hashes, entropy, GUID/FV & strings (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**NetWatch-Local**](https://github.com/AmarNL/NetWatch-Local) | LAN/ARP & TCP port baseline snapshot and drift detector (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**PersistScan**](https://github.com/AmarNL/PersistScan) | Cross-platform startup & persistence auditor with keyword/YARA-lite scan (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**PcapLens**](https://github.com/AmarNL/PcapLens) | Pure-Python `.pcap` / `.pcapng` parser for IPv4/TCP/UDP/DNS/HTTP/TLS/MQTT (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**VaultDrop**](https://github.com/AmarNL/VaultDrop) | Zero-cloud LAN file-sharing HTTP server with PIN, TTL & download limits (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**MetaStrip**](https://github.com/AmarNL/MetaStrip) | Pure-Python EXIF/PNG/OOXML metadata privacy scrubber (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**SealBox**](https://github.com/AmarNL/SealBox) | PBKDF2-HMAC-SHA256 + HMAC-authenticated file/folder archive sealer (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**ClipVault**](https://github.com/AmarNL/ClipVault) | Local encrypted clipboard & snippet vault with search/export (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**MacTool-X**](https://github.com/AmarNL/MacTool-X) | macOS system tweaks, Homebrew audit, LaunchAgent viewer & DNS toolbox (`v0.1.0`) | macOS | ![Shell](https://img.shields.io/badge/Shell-4D4D4D?style=flat-square&logo=gnu-bash&logoColor=white) |
+| [**HomePing**](https://github.com/AmarNL/HomePing) | TCP/ICMP reachability checker, Wake-on-LAN & mobile web status UI (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**DeskPulse**](https://github.com/AmarNL/DeskPulse) | Terminal live/JSON telemetry for CPU, disk, network, host latency & uptime (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**PixelForge-Icon**](https://github.com/AmarNL/PixelForge-Icon) | Pure-Python multi-size PNG & Windows `.ico` app icon generator (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**TerminalDJ**](https://github.com/AmarNL/TerminalDJ) | Zero-cloud procedural WAV ambient & retro mechanical-key soundboard (`v0.1.0`) | Win, macOS, Linux | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
 ---
 
